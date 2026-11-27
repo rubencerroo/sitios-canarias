@@ -3,6 +3,8 @@
 Web para votar los sitios más bonitos de Gran Canaria antes de un viaje con amigos.
 Cada persona vota "¡Quiero ir!" o "Paso" (un voto por persona y sitio) y hay un **ranking en directo**.
 
+**En vivo:** https://sitios-canarias.pages.dev
+
 - **Frontend:** React + Vite + Tailwind CSS v4
 - **Backend:** Cloudflare Pages Functions
 - **Base de datos:** Cloudflare D1 (SQLite)
