@@ -1,0 +1,10 @@
+name = "sitios-canarias"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "dist"
+
+# Base de datos D1. Sustituye database_id por el que te dé:
+#   npx wrangler d1 create sitios-canarias
+[[d1_databases]]
+binding = "DB"
+database_name = "sitios-canarias"
+database_id = "f7712832-0cc1-4dc7-bc3e-9d9d9a62cf3b"
